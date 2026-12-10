@@ -1,0 +1,150 @@
+# python Rupp . introduction
+----Lab01_python_Funedition_part_I
+|
+|
+Chapter I – Python Programming Fundamentals, Part I
+Collect all screenshots of your code execution results into PDF file and provide a GitHub
+repository link containing your source code.
+1. Install Python and Visual Studio Code
+1. Download Python 3 from 
+Python Downloads and install it for your operating system. On
+Windows, enable Add Python to PATH if offered by the installer.
+2. Open Command Prompt or Terminal and check the installation:
+python --version
+python3 --version
+ if 
+python
+ is unavailable. On Windows, 
+py --version
+On macOS or Linux, use 
+is another option. Use the command that works on your computer consistently in the
+remaining steps.
+1. Download and install 
+Visual Studio Code.
+2. Open VS Code, click Extensions, search for Python, and install the extension published
+by Microsoft.
+3. Create a folder named 
+Lab01 
+. In VS Code, select File 
+→
+ Open Folder and open 
+4. Open the Command Palette (
+Ctrl+Shift+P
+ on Windows/Linux or 
+Lab01 
+.
+Cmd+Shift+P
+ on macOS),
+search for Python: Select Interpreter, and select your installed Python interpreter.
+2. Install and launch Jupyter Notebook
+Open Terminal 
+→
+ New Terminal in VS Code. Create a virtual environment to keep your
+Python packages separate:
+python -m venv .venv
+Activate it using the command for your terminal:
+Windows Command Prompt:
+.venv\Scripts\activate.bat
+1
+Lab01_Python_Fundamentals_Part_I
+Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
+macOS/Linux:
+source .venv/bin/activate
+If PowerShell blocks activation, use Command Prompt instead. Select the 
+in VS Code. Install and launch Notebook:
+python -m pip install notebook
+python -m notebook
+.venv
+ interpreter
+In your browser, create a Python notebook. Type the following code in a cell and press Shift
++ Enter.
+print("Hello, World!")
+Expected output:
+Hello, World!
+hello_notebook.ipynb
+ in 
+Save the notebook as 
+to stop the notebook server. 
+Use VS Code and Python scripts for the remaining exercises.
+Lab01 
+. Return to the terminal and press 
+3. Example 1: Writing and running a Python script
+In the VS Code Explorer, click New File and name it 
+example01.py 
+.
+# My first Python program
+print("Hello, Python!")
+print("Welcome to APL 1")
+Ctrl+C
+Save the file. Run it using Run Python File or type the following in the terminal:
+python example01.py
+2
+Lab01_Python_Fundamentals_Part_I
+Expected output:
+Hello, Python!
+Welcome to APL 1
+4. Example 2: Variables and data types
+Create 
+example02.py 
+. Imagine a student profile for a campus app.
+name = "Dara"
+age = 20
+coffee_price = 2.50
+is_student = True
+print("Name:", name)
+print("Age:", age)
+print("Coffee price:", coffee_price)
+print("Student:", is_student)
+print(type(name))
+print(type(age))
+print(type(coffee_price))
+print(type(is_student))
+Expected output:
+Name: Dara
+Age: 20
+Coffee price: 2.5
+Student: True
+<class 'str'>
+<class 'int'>
+<class 'float'>
+<class 'bool'>
+5. Example 3: Collection data types
+Create 
+example03.py 
+.
+favorite_foods = ["Kuy Teav", "Fish Amok", "Bai Sach Chrouk"]
+video_resolution = (1920, 1080)
+student = {"name": "Dara", "age": 20}
+3
+Lab01_Python_Fundamentals_Part_I
+interests = {"Gaming", "Music", "Coding"
+interests = {"Gaming", "Music", "Coding"}
+print(favorite_foods)
+print(video_resolution)
+print(student)
+print(interests)
+Expected output (set order may vary):
+['Kuy Teav', 'Fish Amok', 'Bai Sach Chrouk']
+(1920, 1080)
+{'name': 'Dara', 'age': 20}
+{'Gaming', 'Music', 'Coding'}
+6. Example 4: User input and currency conversion
+Create 
+example04.py 
+. Write a program that asks the user to enter an amount in US Dollars
+(USD) and converts it to Cambodian Riel (KHR), assuming a fixed exchange rate of 1 USD =
+4,100 KHR.
+EXCHANGE_RATE = 4100
+amount_usd = float(input("Enter the amount in USD: "))
+amount_riel = amount_usd * EXCHANGE_RATE
+print(f"Total amount: {amount_riel:,.2f} KHR")
+Example output:
+Enter the amount in USD: 2.5
+Total amount: 10,250.00 KHR
+7. Example 5: Arithmetic operators
+Create 
+example05.py 
+. Convert video duration from seconds to minutes and seconds.
+total_seconds = int(input("Enter video duration in seconds: "))
+minutes = total_seconds // 6
